@@ -1,15 +1,24 @@
-# Topic 01 – Unit Converter
+# Topic 01 – Python Practice
 
-A simple Python program that converts between units using a menu.
+This folder contains two beginner Python programs.
 
-## What it does
+## Files
+
+- `converter.py` – Unit converter (menu-based)
+- `management_system.py` – Student Management System (OOP + CRUD)
+
+---
+
+## 1. Unit Converter (`converter.py`)
+
+### What it does
 
 - Converts kilometers to miles
 - Converts Celsius to Fahrenheit
 - Converts kilograms to pounds
 - Asks the user to pick an option with `input()` and uses `if/elif` to handle it
 
-## How to run
+### How to run
 
 1. Make sure Python 3 is installed.
 2. Open a terminal in the `topic-01` folder.
